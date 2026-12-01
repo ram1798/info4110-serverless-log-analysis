@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-21T18:35:00Z",
+  "event_type": "login",
+  "username": "admin",
+  "source_ip": "198.51.100.25",
+  "status": "failed",
+  "failed_attempts": 8,
+  "message": "Multiple failed authentication attempts detected"
+}
