@@ -1,0 +1,8 @@
+{
+  "events": [
+    {"timestamp": "2026-11-30T09:00:00Z", "event_type": "login", "username": "test_user", "source_ip": "192.0.2.15", "status": "success", "failed_attempts": 0},
+    {"timestamp": "2026-11-30T09:05:00Z", "event_type": "policy_change", "username": "devops1", "source_ip": "192.0.2.20", "target": "INFO4110-Lambda-S3-SNS-Policy"},
+    {"timestamp": "2026-11-30T09:10:00Z", "event_type": "resource_access", "username": "intern2", "source_ip": "192.0.2.31", "resource": "/finance/payroll"},
+    {"timestamp": "2026-11-30T09:15:00Z", "event_type": "resource_access", "username": "test_user", "source_ip": "192.0.2.15", "resource": "/public/docs"}
+  ]
+}

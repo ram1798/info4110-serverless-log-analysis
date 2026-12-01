@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-21T18:30:00Z",
+  "event_type": "login",
+  "username": "test_user",
+  "source_ip": "192.0.2.10",
+  "status": "success",
+  "failed_attempts": 0,
+  "message": "User successfully authenticated"
+}
