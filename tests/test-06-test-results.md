@@ -1,11 +1,10 @@
 # TEST-06: System Testing and Validation Results
 
-**Project:** INFO 4110 Automated Serverless Log Analysis \& Security Alerting
-**Tester:** Harmanjit Shinh (Testing \& Documentation Lead)
-**Supporting member:** Hannaan Kahlon (alert email screenshots)
+**Project:** INFO 4110 
+**Tester:** Harmanjit Shinh 
+**Supporting member:** Hannaan Kahlon 
 **Test date:** December 3, 2026
-**Region:** Canada (Central) ca-central-1
-**Bucket / prefix:** `info4110-security-logs-3478a78dgds` / `incoming/`
+**Bucket:** `info4110-security-logs-3478a78dgds` / `incoming/`
 **Lambda function:** `info4110-log-analyzer` (Python 3.12)
 
 ## Summary
